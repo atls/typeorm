@@ -1,6 +1,11 @@
 {
   "name": "@atls/typeorm-logger",
   "version": "1.0.2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/typeorm.git",
+    "directory": "packages/typeorm-logger"
+  },
   "license": "BSD-3 Clause",
   "type": "module",
   "exports": {

@@ -1,6 +1,11 @@
 {
   "name": "@atls/typeorm-seeding",
   "version": "2.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/typeorm.git",
+    "directory": "packages/typeorm-seeding"
+  },
   "license": "BSD-3-Clause",
   "type": "module",
   "exports": {
